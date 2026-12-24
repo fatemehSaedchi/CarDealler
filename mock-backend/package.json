@@ -1,0 +1,11 @@
+{
+  "name": "car-dealer-mock-backend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}

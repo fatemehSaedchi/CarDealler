@@ -52,8 +52,7 @@ export function Menu({showMobileMenu, setShowMobileMenu, MenuData}: Props) {
         <>
             {
                 showMobileMenu ? (
-                    <div
-                        className={`${showMobileMenu ? '? absolute top-0 right-0 left-0 bottom-0 w-full h-screen bg-black bg-opacity-40 z-[900]' : 'lg:hidden'}`}>
+                    <div className={`${showMobileMenu ? '? absolute top-0 right-0 left-0 bottom-0 w-full h-screen bg-black bg-opacity-40 z-[900]' : 'lg:hidden'}`}>
                         <ul onClick={menuBodyClickHandler}
                             className={`${showMobileMenu ? 'translate-x-0 fixed overflow-y-scroll' : '-translate-x-full absolute'} bg-[#fff] text-secondary-400 font-semibold z-[9999] left-0 top-0 w-full h-screen py-5 px-4 sm:w-8/12 lg:translate-x-0 lg:relative lg:flex lg:bg-transparent lg:w-fit lg:gap-4 lg:p-0 lg:h-fit 2xl:gap-7`}>
                             <li className="lg:hidden mb-28">

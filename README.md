@@ -38,3 +38,44 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+# انتشار روی Vercel
+
+راهنمای انتشار و اجرای API داخلی در [DEPLOYMENT.md](./DEPLOYMENT.md) آمده است. برای اجرای معمول پروژه فقط `npm run dev` کافی است.
+
+# بک‌اند محلی JSON Server
+
+برای اجرای پروژه با داده‌های محلی، ابتدا وابستگی‌ها را نصب کنید.
+
+```bash
+npm install
+pnpm --dir mock-backend install
+```
+
+سپس در دو ترمینال جداگانه اجرا کنید.
+
+```bash
+npm run mock:api
+```
+
+```bash
+npm run dev
+```
+
+رابط کاربری در [localhost:3000](http://localhost:3000) و بک‌اند در [127.0.0.1:4000](http://127.0.0.1:4000) در دسترس است.
+
+داده‌ها در `mock-backend/db.json` ذخیره می‌شوند. مسیرهای خودرو، برند، کلاس، مدل، سوخت، گیربکس، منو، آلبوم، خدمات، اعضای تیم و شعبه با ساختار پاسخ TypeScript پروژه ارائه می‌شوند. فیلتر، مرتب‌سازی و صفحه‌بندی درخواست‌های فعلی نیز پشتیبانی می‌شوند.
+
+برای بازسازی داده‌ها از فایل‌های mock پروژه، دستور زیر را اجرا کنید. این دستور تغییرات دستی پایگاه داده را بازنویسی می‌کند.
+
+```bash
+npm run mock:seed
+```
+
+برای تغییر نشانی بک‌اند، متغیر `NEXT_PUBLIC_MOCK_API_URL` را در فایل `.env.local` تنظیم کنید. پورت سرور با `MOCK_API_PORT` قابل تغییر است.
+
+مسیرهای ورود و ثبت‌نام صرفاً پاسخ نمایشی تولید می‌کنند. اطلاعات ورود ذخیره یا اعتبارسنجی نمی‌شوند و توکن کاربرد واقعی ندارد. این بک‌اند برای توسعه محلی است.
+
+نشانی‌های قبلی API در `src/api/config/ApiClient.ts` و `src/pages/_app.tsx` به صورت کامنت حفظ شده‌اند. توابع API موجود همچنان استفاده می‌شوند.
+
+---
+

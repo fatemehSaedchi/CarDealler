@@ -21,7 +21,7 @@ export function useMenu({title, MenuData}: Prop) {
     if (menusData) {
         const findMenu = menusData.data.filter((item: EntityType<MenuType>) => item.attributes.title === title);
 
-        if (findMenu) {
+        if (findMenu.length) {
             MenuItems = findMenu[0].attributes.menu_items
             MenuItems.data.sort((a, b) => {
                 if (a.attributes.rank > b.attributes.rank)

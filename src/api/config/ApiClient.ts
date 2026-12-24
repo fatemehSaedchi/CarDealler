@@ -2,8 +2,20 @@ import axios from "axios";
 import {toast} from "react-toastify";
 
 export const apiClient = axios.create({
-    baseURL: 'https://cwebgostar.navaxcollege.com/api',
+    // Original Strapi API
+    // baseURL: 'https://cwebgostar.navaxcollege.com/api',
+    // Local JSON Server alternative
+    // baseURL: process.env.NEXT_PUBLIC_MOCK_API_URL || 'http://127.0.0.1:4000',
+    baseURL: process.env.NEXT_PUBLIC_MOCK_API_URL || '/api/mock',
     timeout: 120000
+})
+
+// Preserve the Strapi query options for the mock API adapter.
+apiClient.interceptors.request.use((config) => {
+    if (config.params) {
+        config.params = { __query: JSON.stringify(config.params) }
+    }
+    return config
 })
 
 apiClient.interceptors.response.use(function (response) {

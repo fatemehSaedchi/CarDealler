@@ -25,6 +25,7 @@ import {ModalContextProvider} from "@/store/ModalContext";
 import {AuthContextProvider} from "@/store/AuthContext";
 import {useState} from "react";
 import {isSSR} from "@/utils";
+import mockDatabase from '../../mock-backend/db.json'
 
 
 const montserrat = Montserrat({
@@ -36,7 +37,7 @@ function App({Component, ...pageProps}: AppProps) {
 
 
     // @ts-ignore
-    const MenuData: ApiResponseType<MenuType> = pageProps.initialQueryData.MenuData
+    const MenuData: ApiResponseType<MenuType> = pageProps.initialQueryData?.MenuData
 
     const [queryClient] = useState(() => new QueryClient({
             defaultOptions: {
@@ -101,7 +102,20 @@ App.getInitialProps = async (context: AppContext) : Promise<any & AppInitialProp
     try {
         // get data only on server
         if (isSSR()) {
-            MenuData = await (await fetch('https://cwebgostar.navaxcollege.com/api/menus?populate=%2A')).json()
+            // Original Strapi API
+            // MenuData = await (await fetch('https://cwebgostar.navaxcollege.com/api/menus?populate=%2A')).json()
+            // Local JSON Server alternative
+            // const apiUrl = process.env.NEXT_PUBLIC_MOCK_API_URL || 'http://127.0.0.1:4000'
+            // MenuData = await (await fetch(`${apiUrl}/menus`)).json()
+            const apiUrl = process.env.NEXT_PUBLIC_MOCK_API_URL
+            if (apiUrl) {
+                MenuData = await (await fetch(`${apiUrl}/menus`)).json()
+            } else {
+                const total = mockDatabase.menus.length
+                MenuData = {data: mockDatabase.menus, meta: {pagination: {
+                    page: 1, pageSize: 25, pageCount: Math.ceil(total / 25), total
+                }}}
+            }
         }
     } catch (error) {
         return {...ctx, initialQueryData: {MenuData: null}};

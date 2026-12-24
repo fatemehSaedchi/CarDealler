@@ -1,0 +1,3286 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T16:39:10.396Z",
+        "updatedAt": "2024-02-13T12:13:25.398Z",
+        "excerpt": "Known for its reliability and versatility, the RAV4 offers a comfortable ride and ample cargo space",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 28675,
+        "passenger": 5,
+        "description": "The Toyota RAV4 is a compact crossover SUV produced by the Japanese automobile manufacturer Toyota. It made its debut in Japan and Europe in 1994, and in North America in 1995, being launched in January 1996. The RAV4 is known for starting the wave of compact crossovers, offering a blend of SUV benefits such as increased cargo room, higher visibility, and the option of full-time four-wheel drive, along with maneuverability and versatility. The vehicle’s name is an abbreviation of “Recreational Active Vehicle with 4-wheel drive” or “Robust Accurate Vehicle with 4-wheel drive,” although not all models come equipped with the four-wheel drive system.",
+        "rate": 3.9,
+        "dealCount": "1",
+        "title": "Toyota RAV4",
+        "thumbnail": {
+          "data": {
+            "id": 13,
+            "attributes": {
+              "name": "RAV_MY22_0052_V001_rDLsjogLtGElk.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 380,
+              "height": 380,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_RAV_MY22_0052_V001_rDLsjogLtGElk.jpg",
+                  "hash": "thumbnail_RAV_MY_22_0052_V001_r_D_Lsjog_Lt_G_Elk_119bb17060",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 8.78,
+                  "url": "/assets/images/cars/toyota-rav4/cover.jpg"
+                }
+              },
+              "hash": "RAV_MY_22_0052_V001_r_D_Lsjog_Lt_G_Elk_119bb17060",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 45.28,
+              "url": "/assets/images/cars/toyota-rav4/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T11:58:59.397Z",
+              "updatedAt": "2024-02-13T11:58:59.397Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Compact SUV"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "title": "toyota",
+              "createdAt": "2024-02-12T16:30:28.055Z",
+              "updatedAt": "2024-02-12T16:30:47.392Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "RAV4"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10010,
+              "attributes": {
+                "name": "RAV_MY22_0052_V001_rDLsjogLtGElk.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 380,
+                "height": 380,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_RAV_MY22_0052_V001_rDLsjogLtGElk.jpg",
+                    "hash": "thumbnail_RAV_MY_22_0052_V001_r_D_Lsjog_Lt_G_Elk_119bb17060",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 8.78,
+                    "url": "/assets/images/cars/toyota-rav4/front.jpg"
+                  }
+                },
+                "hash": "RAV_MY_22_0052_V001_r_D_Lsjog_Lt_G_Elk_119bb17060",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 45.28,
+                "url": "/assets/images/cars/toyota-rav4/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T11:58:59.397Z",
+                "updatedAt": "2024-02-13T11:58:59.397Z"
+              }
+            },
+            {
+              "id": 10011,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "hash": "local_0",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-rav4/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                    "hash": "local_0",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-rav4/interior.jpg"
+                  }
+                },
+                "alternativeText": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10012,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "hash": "local_1",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-rav4/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                    "hash": "local_1",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-rav4/rear.jpg"
+                  }
+                },
+                "alternativeText": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-13T11:16:33.014Z",
+        "updatedAt": "2024-02-13T12:39:06.784Z",
+        "excerpt": "The Highlander is a spacious SUV with a refined interior, strong safety features, and smooth ride.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 39120,
+        "passenger": 8,
+        "description": "The Toyota Highlander is a practical and easy-to-drive three-row family SUV. It offers a smooth ride, good fuel economy, and plenty of standard features. However, the third-row seats are somewhat cramped, and cargo space behind the third row is limited compared to some rivals",
+        "rate": 4,
+        "dealCount": "2",
+        "title": "Toyota Highlander",
+        "thumbnail": {
+          "data": {
+            "id": 22,
+            "attributes": {
+              "name": "Toyota Highlander.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 500,
+              "height": 333,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Toyota Highlander.jpg",
+                  "hash": "thumbnail_Toyota_Highlander_ac5c5c87ef",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 234,
+                  "height": 156,
+                  "size": 6.59,
+                  "url": "/assets/images/cars/toyota-highlander/cover.jpg"
+                }
+              },
+              "hash": "Toyota_Highlander_ac5c5c87ef",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 12.1,
+              "url": "/assets/images/cars/toyota-highlander/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:37:21.658Z",
+              "updatedAt": "2024-02-13T12:37:21.658Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 2,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Midsize SUV"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "title": "toyota",
+              "createdAt": "2024-02-12T16:30:28.055Z",
+              "updatedAt": "2024-02-12T16:30:47.392Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 2,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Highlander"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10020,
+              "attributes": {
+                "name": "Toyota Highlander.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 500,
+                "height": 333,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Toyota Highlander.jpg",
+                    "hash": "thumbnail_Toyota_Highlander_ac5c5c87ef",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 234,
+                    "height": 156,
+                    "size": 6.59,
+                    "url": "/assets/images/cars/toyota-highlander/front.jpg"
+                  }
+                },
+                "hash": "Toyota_Highlander_ac5c5c87ef",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 12.1,
+                "url": "/assets/images/cars/toyota-highlander/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:37:21.658Z",
+                "updatedAt": "2024-02-13T12:37:21.658Z"
+              }
+            },
+            {
+              "id": 10021,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "hash": "local_1",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-highlander/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                    "hash": "local_1",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-highlander/interior.jpg"
+                  }
+                },
+                "alternativeText": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10022,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "hash": "local_2",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-highlander/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                    "hash": "local_2",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-highlander/rear.jpg"
+                  }
+                },
+                "alternativeText": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-13T11:19:13.436Z",
+        "updatedAt": "2024-02-13T12:46:24.659Z",
+        "excerpt": "Renowned for its off-road capability and durability, the 4Runner is rugged SUV built for adventure.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 42100,
+        "passenger": 7,
+        "description": "The Toyota 4Runner is a rugged truck-based SUV known for its off-road capability and versatility. It offers a wide variety of configurations to suit different buyers and has a versatile cargo area, especially with the optional slide-out floor. While it may not be the most polished SUV in terms of ride quality compared to more modern crossover SUVs, it provides seating for up to seven people and is perfect for off-road adventures or those who appreciate its classic style",
+        "rate": 3.8,
+        "dealCount": "3",
+        "title": "Toyota 4Runner",
+        "thumbnail": {
+          "data": {
+            "id": 25,
+            "attributes": {
+              "name": "Toyota 4Runner.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 600,
+              "height": 400,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Toyota 4Runner.jpg",
+                  "hash": "thumbnail_Toyota_4_Runner_89e791b72d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 234,
+                  "height": 156,
+                  "size": 7.28,
+                  "url": "/assets/images/cars/toyota-4runner/cover.jpg"
+                },
+                "small": {
+                  "name": "small_Toyota 4Runner.jpg",
+                  "hash": "small_Toyota_4_Runner_89e791b72d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 500,
+                  "height": 333,
+                  "size": 24.36,
+                  "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                }
+              },
+              "hash": "Toyota_4_Runner_89e791b72d",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 16.15,
+              "url": "/assets/images/cars/toyota-4runner/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:44:29.185Z",
+              "updatedAt": "2024-02-13T12:44:29.185Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 2,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Midsize SUV"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "title": "toyota",
+              "createdAt": "2024-02-12T16:30:28.055Z",
+              "updatedAt": "2024-02-12T16:30:47.392Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 3,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "4Runner"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10030,
+              "attributes": {
+                "name": "Toyota 4Runner.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 600,
+                "height": 400,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Toyota 4Runner.jpg",
+                    "hash": "thumbnail_Toyota_4_Runner_89e791b72d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 234,
+                    "height": 156,
+                    "size": 7.28,
+                    "url": "/assets/images/cars/toyota-4runner/front.jpg"
+                  },
+                  "small": {
+                    "name": "small_Toyota 4Runner.jpg",
+                    "hash": "small_Toyota_4_Runner_89e791b72d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 500,
+                    "height": 333,
+                    "size": 24.36,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  }
+                },
+                "hash": "Toyota_4_Runner_89e791b72d",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 16.15,
+                "url": "/assets/images/cars/toyota-4runner/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:44:29.185Z",
+                "updatedAt": "2024-02-13T12:44:29.185Z"
+              }
+            },
+            {
+              "id": 10031,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "hash": "local_2",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-4runner/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                    "hash": "local_2",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-4runner/interior.jpg"
+                  }
+                },
+                "alternativeText": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10032,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "hash": "local_3",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-4runner/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                    "hash": "local_3",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-4runner/rear.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-13T11:20:20.413Z",
+        "updatedAt": "2024-02-13T12:21:06.217Z",
+        "excerpt": "With its powerful V8 engine spacious interior the Sequoia ideal for hauling large families or towing trailers",
+        "fuel": {
+          "data": {
+            "id": 3,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Hybrid"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 63125,
+        "passenger": 8,
+        "description": "The 2024 Toyota Sequoia starts at a base price of $63,125. It features a 437-horsepower iForce MAX Twin-Turbo V6 Hybrid powertrain, making it a robust choice for towing and hauling. The interior is well-equipped with tech features, but the third-row seating is more suitable for kids than adults. Cargo space behind the third row is limited, and stowing the rearmost seats results in an uneven cargo floor. While the Sequoia offers hybrid power, rivals like the Chevy Tahoe and Ford Expedition provide better practicality and versatility.",
+        "rate": 3.5,
+        "dealCount": "4",
+        "title": "Toyota Sequoia",
+        "thumbnail": {
+          "data": {
+            "id": 16,
+            "attributes": {
+              "name": "SEQ_MY23_0001_V002_ZH6MPmDUtQPAEsNUDomtnukp_m0.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 380,
+              "height": 380,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_SEQ_MY23_0001_V002_ZH6MPmDUtQPAEsNUDomtnukp_m0.jpg",
+                  "hash": "thumbnail_SEQ_MY_23_0001_V002_ZH_6_M_Pm_D_Ut_QPA_Es_NU_Domtnukp_m0_a09f8d9696",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 6.04,
+                  "url": "/assets/images/cars/toyota-sequoia/cover.jpg"
+                }
+              },
+              "hash": "SEQ_MY_23_0001_V002_ZH_6_M_Pm_D_Ut_QPA_Es_NU_Domtnukp_m0_a09f8d9696",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 23.8,
+              "url": "/assets/images/cars/toyota-sequoia/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:15:48.136Z",
+              "updatedAt": "2024-02-13T12:15:48.136Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 5,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Full-size SUV"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "title": "toyota",
+              "createdAt": "2024-02-12T16:30:28.055Z",
+              "updatedAt": "2024-02-12T16:30:47.392Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Sequoia"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10040,
+              "attributes": {
+                "name": "SEQ_MY23_0001_V002_ZH6MPmDUtQPAEsNUDomtnukp_m0.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 380,
+                "height": 380,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_SEQ_MY23_0001_V002_ZH6MPmDUtQPAEsNUDomtnukp_m0.jpg",
+                    "hash": "thumbnail_SEQ_MY_23_0001_V002_ZH_6_M_Pm_D_Ut_QPA_Es_NU_Domtnukp_m0_a09f8d9696",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 6.04,
+                    "url": "/assets/images/cars/toyota-sequoia/front.jpg"
+                  }
+                },
+                "hash": "SEQ_MY_23_0001_V002_ZH_6_M_Pm_D_Ut_QPA_Es_NU_Domtnukp_m0_a09f8d9696",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 23.8,
+                "url": "/assets/images/cars/toyota-sequoia/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:15:48.136Z",
+                "updatedAt": "2024-02-13T12:15:48.136Z"
+              }
+            },
+            {
+              "id": 10041,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "hash": "local_3",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-sequoia/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                    "hash": "local_3",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-sequoia/interior.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10042,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "hash": "local_4",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-sequoia/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                    "hash": "local_4",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-sequoia/rear.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "createdAt": "2024-02-13T11:21:30.981Z",
+        "updatedAt": "2024-02-13T12:51:51.441Z",
+        "excerpt": "The CR-V is known for its fuel efficiency and spacious interior.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 29500,
+        "passenger": 5,
+        "description": "The Honda CR-V is a smooth and comfortable small SUV known for its excellent storage space and helpful tech features. The latest version offers a satisfying blend of comfort, practicality, and versatility. While it’s no longer the clear leader due to improved competitors like the Hyundai Tucson, Kia Sportage, and Mazda CX-50, the CR-V remains a benchmark for the class",
+        "rate": 4.1,
+        "dealCount": null,
+        "title": "Honda CR-V",
+        "thumbnail": {
+          "data": {
+            "id": 28,
+            "attributes": {
+              "name": "Honda CR-V.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 262,
+              "height": 148,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Honda CR-V.jpg",
+                  "hash": "thumbnail_Honda_CR_V_03f420c78c",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 245,
+                  "height": 138,
+                  "size": 6.42,
+                  "url": "/assets/images/cars/honda-cr-v/cover.jpg"
+                }
+              },
+              "hash": "Honda_CR_V_03f420c78c",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 6.35,
+              "url": "/assets/images/cars/honda-cr-v/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:50:39.348Z",
+              "updatedAt": "2024-02-13T12:50:39.348Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Compact SUV"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 2,
+            "attributes": {
+              "title": "Honda",
+              "createdAt": "2024-02-13T10:35:27.093Z",
+              "updatedAt": "2024-02-13T10:35:27.093Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 5,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "CR-V"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10050,
+              "attributes": {
+                "name": "Honda CR-V.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 262,
+                "height": 148,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Honda CR-V.jpg",
+                    "hash": "thumbnail_Honda_CR_V_03f420c78c",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 245,
+                    "height": 138,
+                    "size": 6.42,
+                    "url": "/assets/images/cars/honda-cr-v/front.jpg"
+                  }
+                },
+                "hash": "Honda_CR_V_03f420c78c",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 6.35,
+                "url": "/assets/images/cars/honda-cr-v/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:50:39.348Z",
+                "updatedAt": "2024-02-13T12:50:39.348Z"
+              }
+            },
+            {
+              "id": 10051,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "hash": "local_4",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/honda-cr-v/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                    "hash": "local_4",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/honda-cr-v/interior.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10052,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "hash": "local_5",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/honda-cr-v/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                    "hash": "local_5",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/honda-cr-v/rear.jpg"
+                  }
+                },
+                "alternativeText": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "createdAt": "2024-02-13T11:23:07.389Z",
+        "updatedAt": "2024-02-13T13:27:07.548Z",
+        "excerpt": "The F-150 is renowned for its towing capacity and rugged build.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 33835,
+        "passenger": 6,
+        "description": "The Ford F-150 is a versatile full-size pickup truck that caters to various needs. From powerful engines to smart technology, the F-150 offers a combination of features to fit all aspects of your life. It puts productivity at the forefront with available built-in electrical power and a convenient tailgate work surface. The 2023 F-150 PowerBoost Hybrid combines powerful performance with legendary capability. Whether you need it for work or play, the F-150 has you covered",
+        "rate": 4.4,
+        "dealCount": null,
+        "title": "Ford F-150",
+        "thumbnail": {
+          "data": {
+            "id": 31,
+            "attributes": {
+              "name": "Ford F-150.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 331,
+              "height": 234,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Ford F-150.jpg",
+                  "hash": "thumbnail_Ford_F_150_83751248c9",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 221,
+                  "height": 156,
+                  "size": 9.23,
+                  "url": "/assets/images/cars/ford-f-150/cover.jpg"
+                }
+              },
+              "hash": "Ford_F_150_83751248c9",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 17.55,
+              "url": "/assets/images/cars/ford-f-150/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T13:04:06.771Z",
+              "updatedAt": "2024-02-13T13:04:06.771Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Compact SUV"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 3,
+            "attributes": {
+              "title": "Ford",
+              "createdAt": "2024-02-13T10:36:01.548Z",
+              "updatedAt": "2024-02-13T10:36:01.548Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 6,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "F-150"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10060,
+              "attributes": {
+                "name": "Ford F-150.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 331,
+                "height": 234,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Ford F-150.jpg",
+                    "hash": "thumbnail_Ford_F_150_83751248c9",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 221,
+                    "height": 156,
+                    "size": 9.23,
+                    "url": "/assets/images/cars/ford-f-150/front.jpg"
+                  }
+                },
+                "hash": "Ford_F_150_83751248c9",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 17.55,
+                "url": "/assets/images/cars/ford-f-150/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T13:04:06.771Z",
+                "updatedAt": "2024-02-13T13:04:06.771Z"
+              }
+            },
+            {
+              "id": 10061,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "hash": "local_5",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/ford-f-150/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                    "hash": "local_5",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/ford-f-150/interior.jpg"
+                  }
+                },
+                "alternativeText": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10062,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "hash": "local_6",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/ford-f-150/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                    "hash": "local_6",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/ford-f-150/rear.jpg"
+                  }
+                },
+                "alternativeText": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "createdAt": "2024-02-13T11:24:10.443Z",
+        "updatedAt": "2024-02-13T12:30:46.245Z",
+        "excerpt": "The Malibu offers a smooth ride and a comfortable, upscale interior.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 25000,
+        "passenger": 5,
+        "description": "The 2024 Chevrolet Malibu is a comfortable midsize sedan with good fuel economy, but it lags far behind the rest of its class in terms of features, engine performance, and interior quality. While it offers a spacious and reasonably fuel-efficient ride, its cabin feels outdated and cheap, and the engine performance is underwhelming. We recommend considering more modern competitors like the Honda Accord or Kia K5, which offer better tech, convenience, and safety features",
+        "rate": 3.6,
+        "dealCount": null,
+        "title": "Chevrolet Malibu",
+        "thumbnail": {
+          "data": {
+            "id": 19,
+            "attributes": {
+              "name": "2024_Chevrolet_Malibu_6.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 960,
+              "height": 720,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_2024_Chevrolet_Malibu_6.jpg",
+                  "hash": "thumbnail_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 208,
+                  "height": 156,
+                  "size": 5.09,
+                  "url": "/assets/images/cars/chevrolet-malibu/cover.jpg"
+                },
+                "medium": {
+                  "name": "medium_2024_Chevrolet_Malibu_6.jpg",
+                  "hash": "medium_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 750,
+                  "height": 563,
+                  "size": 36.95,
+                  "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                },
+                "small": {
+                  "name": "small_2024_Chevrolet_Malibu_6.jpg",
+                  "hash": "small_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 500,
+                  "height": 375,
+                  "size": 19.17,
+                  "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                }
+              },
+              "hash": "2024_Chevrolet_Malibu_6_4ceeb8b49d",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 53.87,
+              "url": "/assets/images/cars/chevrolet-malibu/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:28:34.468Z",
+              "updatedAt": "2024-02-13T12:28:34.468Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Compact SUV"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "title": "Chevrolet",
+              "createdAt": "2024-02-13T10:36:45.891Z",
+              "updatedAt": "2024-02-13T10:36:45.891Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Malibu"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10070,
+              "attributes": {
+                "name": "2024_Chevrolet_Malibu_6.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 960,
+                "height": 720,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_2024_Chevrolet_Malibu_6.jpg",
+                    "hash": "thumbnail_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 208,
+                    "height": 156,
+                    "size": 5.09,
+                    "url": "/assets/images/cars/chevrolet-malibu/front.jpg"
+                  },
+                  "medium": {
+                    "name": "medium_2024_Chevrolet_Malibu_6.jpg",
+                    "hash": "medium_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 750,
+                    "height": 563,
+                    "size": 36.95,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  },
+                  "small": {
+                    "name": "small_2024_Chevrolet_Malibu_6.jpg",
+                    "hash": "small_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 500,
+                    "height": 375,
+                    "size": 19.17,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  }
+                },
+                "hash": "2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 53.87,
+                "url": "/assets/images/cars/chevrolet-malibu/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:28:34.468Z",
+                "updatedAt": "2024-02-13T12:28:34.468Z"
+              }
+            },
+            {
+              "id": 10071,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "hash": "local_6",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/chevrolet-malibu/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                    "hash": "local_6",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/chevrolet-malibu/interior.jpg"
+                  }
+                },
+                "alternativeText": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10072,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "hash": "local_7",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/chevrolet-malibu/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                    "hash": "local_7",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/chevrolet-malibu/rear.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "createdAt": "2024-02-13T11:25:26.336Z",
+        "updatedAt": "2024-02-13T13:13:36.501Z",
+        "excerpt": "The 5 Series offers a blend of performance and luxury with a variety of engine options.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 55195,
+        "passenger": 5,
+        "description": "The 2024 BMW 5 Series is an executive car that combines quiet luxury, handsome styling, and a host of powertrain options. Its spacious and plush cabin makes it a pleasant place to spend your commute, while the available powertrains cater to various needs, from fuel efficiency to roaring V-8 performance. The 5 Series has been fully redesigned for 2024, with sharper exterior styling and upgraded tech features to keep it competitive against rivals like the Audi A6, Genesis G80, and Mercedes-Benz E-Class",
+        "rate": 4.1,
+        "dealCount": null,
+        "title": "BMW 5 Series",
+        "thumbnail": {
+          "data": {
+            "id": 34,
+            "attributes": {
+              "name": "BMW 5 Series.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 262,
+              "height": 174,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_BMW 5 Series.jpg",
+                  "hash": "thumbnail_BMW_5_Series_88649e9df6",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 235,
+                  "height": 156,
+                  "size": 5.22,
+                  "url": "/assets/images/cars/bmw-5-series/cover.jpg"
+                }
+              },
+              "hash": "BMW_5_Series_88649e9df6",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 5.55,
+              "url": "/assets/images/cars/bmw-5-series/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T13:11:49.995Z",
+              "updatedAt": "2024-02-13T13:11:49.995Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Luxury Car"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 6,
+            "attributes": {
+              "title": "BMW",
+              "createdAt": "2024-02-13T11:03:16.515Z",
+              "updatedAt": "2024-02-13T11:03:16.515Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 8,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "5 Series"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10080,
+              "attributes": {
+                "name": "BMW 5 Series.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 262,
+                "height": 174,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_BMW 5 Series.jpg",
+                    "hash": "thumbnail_BMW_5_Series_88649e9df6",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 235,
+                    "height": 156,
+                    "size": 5.22,
+                    "url": "/assets/images/cars/bmw-5-series/front.jpg"
+                  }
+                },
+                "hash": "BMW_5_Series_88649e9df6",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 5.55,
+                "url": "/assets/images/cars/bmw-5-series/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T13:11:49.995Z",
+                "updatedAt": "2024-02-13T13:11:49.995Z"
+              }
+            },
+            {
+              "id": 10081,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "hash": "local_7",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/bmw-5-series/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                    "hash": "local_7",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/bmw-5-series/interior.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10082,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "hash": "local_8",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/bmw-5-series/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                    "hash": "local_8",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/bmw-5-series/rear.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "attributes": {
+        "createdAt": "2024-02-13T11:26:55.938Z",
+        "updatedAt": "2024-02-13T13:29:04.307Z",
+        "excerpt": "The GLC offers a luxurious interior and a smooth ride with plenty of power.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 48600,
+        "passenger": 5,
+        "description": "The 2024 Mercedes-Benz GLC-class is a compact luxury SUV that offers a smooth and efficient powertrain, a classy interior, and plenty of helpful technology features. While it may lack the driving verve of some sportier rivals, it compensates with a luxurious cabin and practicality. The GLC300 comes with a 255-horsepower turbocharged four-cylinder engine and is available in rear-wheel drive or all-wheel drive. It’s a great choice for those who prioritize comfort and luxury over sheer performance",
+        "rate": 4,
+        "dealCount": null,
+        "title": "Mercedes-Benz GLC",
+        "thumbnail": {
+          "data": {
+            "id": 37,
+            "attributes": {
+              "name": "2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 640,
+              "height": 639,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                  "hash": "thumbnail_2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 7.14,
+                  "url": "/assets/images/cars/mercedes-benz-glc/cover.jpg"
+                },
+                "small": {
+                  "name": "small_2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                  "hash": "small_2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 500,
+                  "height": 499,
+                  "size": 55.21,
+                  "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                }
+              },
+              "hash": "2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 81.93,
+              "url": "/assets/images/cars/mercedes-benz-glc/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T13:18:01.420Z",
+              "updatedAt": "2024-02-13T13:18:01.420Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 3,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Luxury Compact SUV"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "title": "Mercedes-Benz",
+              "createdAt": "2024-02-13T11:13:23.350Z",
+              "updatedAt": "2024-02-13T11:13:23.350Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 9,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "GLC"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10090,
+              "attributes": {
+                "name": "2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 640,
+                "height": 639,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                    "hash": "thumbnail_2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 7.14,
+                    "url": "/assets/images/cars/mercedes-benz-glc/front.jpg"
+                  },
+                  "small": {
+                    "name": "small_2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                    "hash": "small_2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 500,
+                    "height": 499,
+                    "size": 55.21,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  }
+                },
+                "hash": "2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 81.93,
+                "url": "/assets/images/cars/mercedes-benz-glc/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T13:18:01.420Z",
+                "updatedAt": "2024-02-13T13:18:01.420Z"
+              }
+            },
+            {
+              "id": 10091,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "hash": "local_8",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/mercedes-benz-glc/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                    "hash": "local_8",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/mercedes-benz-glc/interior.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10092,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "hash": "local_9",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/mercedes-benz-glc/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                    "hash": "local_9",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/mercedes-benz-glc/rear.jpg"
+                  }
+                },
+                "alternativeText": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "attributes": {
+        "createdAt": "2024-02-13T11:28:04.923Z",
+        "updatedAt": "2024-02-13T13:26:04.701Z",
+        "excerpt": "The A4 offers a blend of performance and luxury with advanced technology.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Gas"
+            }
+          }
+        },
+        "transmition": "Automatic",
+        "price": 41200,
+        "passenger": 5,
+        "description": "The 2024 Audi A4 is a luxury sedan with more technology and an upgraded design. It offers standard quattro® all-wheel drive, a 261-hp engine, and a 30 MPG fuel economy rating. While it may lack the visual drama of some competitors, the A4 delivers a compelling blend of performance, refinement, technology, and interior quality for the price. Its turbocharged four-cylinder engines provide enough muscle, and the standard all-wheel drive ensures balanced handling and foul-weather grip. The interior, carefully assembled with premium materials, exudes quality, although a touch more playful style might lighten the mood. The A4 remains a strong contender in the luxury compact sedan segment",
+        "rate": 4,
+        "dealCount": null,
+        "title": "Audi A4",
+        "thumbnail": {
+          "data": {
+            "id": 40,
+            "attributes": {
+              "name": "Audi A4.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 284,
+              "height": 234,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Audi A4.jpg",
+                  "hash": "thumbnail_Audi_A4_86db4da832",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 189,
+                  "height": 156,
+                  "size": 6.18,
+                  "url": "/assets/images/cars/audi-a4/cover.jpg"
+                }
+              },
+              "hash": "Audi_A4_86db4da832",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 11.19,
+              "url": "/assets/images/cars/audi-a4/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T13:24:47.637Z",
+              "updatedAt": "2024-02-13T13:24:47.637Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Luxury Car"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 5,
+            "attributes": {
+              "title": "Audi",
+              "createdAt": "2024-02-13T10:38:17.915Z",
+              "updatedAt": "2024-02-13T10:40:25.530Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 10,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "A4"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "Automatic"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10100,
+              "attributes": {
+                "name": "Audi A4.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 284,
+                "height": 234,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Audi A4.jpg",
+                    "hash": "thumbnail_Audi_A4_86db4da832",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 189,
+                    "height": 156,
+                    "size": 6.18,
+                    "url": "/assets/images/cars/audi-a4/front.jpg"
+                  }
+                },
+                "hash": "Audi_A4_86db4da832",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 11.19,
+                "url": "/assets/images/cars/audi-a4/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T13:24:47.637Z",
+                "updatedAt": "2024-02-13T13:24:47.637Z"
+              }
+            },
+            {
+              "id": 10101,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "hash": "local_0",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/audi-a4/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                    "hash": "local_0",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/audi-a4/interior.jpg"
+                  }
+                },
+                "alternativeText": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10102,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "hash": "local_1",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/audi-a4/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                    "hash": "local_1",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/audi-a4/rear.jpg"
+                  }
+                },
+                "alternativeText": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Comfortable seating and modern interior."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "car-brands": [
+    {
+      "id": 1,
+      "attributes": {
+        "title": "toyota",
+        "createdAt": "2024-02-12T16:30:28.055Z",
+        "updatedAt": "2024-02-12T16:30:47.392Z"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "title": "Honda",
+        "createdAt": "2024-02-13T10:35:27.093Z",
+        "updatedAt": "2024-02-13T10:35:27.093Z"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "title": "Ford",
+        "createdAt": "2024-02-13T10:36:01.548Z",
+        "updatedAt": "2024-02-13T10:36:01.548Z"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "title": "Chevrolet",
+        "createdAt": "2024-02-13T10:36:45.891Z",
+        "updatedAt": "2024-02-13T10:36:45.891Z"
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "title": "Audi",
+        "createdAt": "2024-02-13T10:38:17.915Z",
+        "updatedAt": "2024-02-13T10:40:25.530Z"
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "title": "BMW",
+        "createdAt": "2024-02-13T11:03:16.515Z",
+        "updatedAt": "2024-02-13T11:03:16.515Z"
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "title": "Mercedes-Benz",
+        "createdAt": "2024-02-13T11:13:23.350Z",
+        "updatedAt": "2024-02-13T11:13:23.350Z"
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "title": "Porsche",
+        "createdAt": "2024-02-14T15:34:36.378Z",
+        "updatedAt": "2024-02-14T15:34:36.378Z"
+      }
+    },
+    {
+      "id": 9,
+      "attributes": {
+        "title": "Nissan",
+        "createdAt": "2024-02-14T15:41:18.871Z",
+        "updatedAt": "2024-02-14T15:41:18.871Z"
+      }
+    },
+    {
+      "id": 10,
+      "attributes": {
+        "title": "Jaguar",
+        "createdAt": "2024-02-14T15:55:50.596Z",
+        "updatedAt": "2024-02-14T15:55:50.596Z"
+      }
+    }
+  ],
+  "car-classes": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Compact SUV"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Midsize SUV"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Luxury Compact SUV"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Luxury Car"
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Full-size SUV"
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Sedan"
+      }
+    }
+  ],
+  "car-models": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "RAV4"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Highlander"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "4Runner"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Sequoia"
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "CR-V"
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "F-150"
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Malibu"
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "5 Series"
+      }
+    },
+    {
+      "id": 9,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "GLC"
+      }
+    },
+    {
+      "id": 10,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "A4"
+      }
+    }
+  ],
+  "fuels": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Gas"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Diesel"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Hybrid"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Electric"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Automatic"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Manual"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "CVT"
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "icon": "icon-star-full",
+        "title": "FIND",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "icon": "icon-Vector",
+        "title": "UPDATE",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "icon": "icon-shield",
+        "title": "SECURE",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "icon": "icon-Vector",
+        "title": "WE DELIVER",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam"
+      }
+    }
+  ],
+  "team-members": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Tommy Hank",
+        "image": {
+          "data": {
+            "id": 500,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/craig-mckay-jmURdhtm7Ng-unsplash.jpg",
+              "name": "Tommy Hank",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Emilia Johnson",
+        "image": {
+          "data": {
+            "id": 501,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/batel-studio-ttSRjiYG_WM-unsplash.jpg",
+              "name": "Emilia Johnson",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Mark Steven",
+        "image": {
+          "data": {
+            "id": 502,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/ian-dooley-d1UPkiFd04A-unsplash.jpg",
+              "name": "Mark Steven",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Cindy Stark",
+        "image": {
+          "data": {
+            "id": 503,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/christina-wocintechchat-com-0Zx1bDv5BNY-unsplash.jpg",
+              "name": "Cindy Stark",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Wanda Hummels",
+        "image": {
+          "data": {
+            "id": 504,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/stefan-stefancik-QXevDflbl8A-unsplash.jpg",
+              "name": "Wanda Hummels",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "David Lee",
+        "image": {
+          "data": {
+            "id": 505,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/joseph-gonzalez-iFgRcqHznqg-unsplash.jpg",
+              "name": "David Lee",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Franklin Mc. Good",
+        "image": {
+          "data": {
+            "id": 506,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/leilani-angel-K84vnnzxmTQ-unsplash.jpg",
+              "name": "Franklin Mc. Good",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "James Rodriguez",
+        "image": {
+          "data": {
+            "id": 507,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/vicky-hladynets-C8Ta0gwPbQg-unsplash.jpg",
+              "name": "James Rodriguez",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    }
+  ],
+  "albums": [
+    {
+      "id": 1,
+      "attributes": {
+        "title": "classicCars",
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "Images": {
+          "data": [
+            {
+              "id": 100,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "hash": "local_0",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                    "hash": "local_0",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  }
+                },
+                "alternativeText": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 101,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "hash": "local_1",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                    "hash": "local_1",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/alec-jones-WDsmqzxy8Ig-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 102,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "hash": "local_2",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                    "hash": "local_2",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/andre-tan-c0L4tPfaXJo-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 103,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "hash": "local_3",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                    "hash": "local_3",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/bradley-dunn-qijkjkJm63c-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 104,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "hash": "local_4",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                    "hash": "local_4",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/bradley-dunn-qijkjkJm63c-unsplash11.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "title": "sportCars",
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "Images": {
+          "data": [
+            {
+              "id": 105,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "hash": "local_5",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                    "hash": "local_5",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/dillon-kydd-SHXCj2Syo7c-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 106,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "hash": "local_6",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                    "hash": "local_6",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/robin-vet-q6LFMQ6wVZ0-unsplash1.jpg"
+                  }
+                },
+                "alternativeText": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 107,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "hash": "local_7",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                    "hash": "local_7",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/serjan-midili--tMDG1xRhnQ-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 108,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "hash": "local_8",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                    "hash": "local_8",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/serjan-midili-8iZdhhP5bwg-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 109,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "hash": "local_9",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                    "hash": "local_9",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "menus": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "main menu",
+        "position": "main menu",
+        "menu_items": {
+          "data": [
+            {
+              "id": 1,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "Home",
+                "link": "/",
+                "rank": 1
+              }
+            },
+            {
+              "id": 2,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "Products",
+                "link": "/products",
+                "rank": 2
+              }
+            },
+            {
+              "id": 3,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "About",
+                "link": "/about",
+                "rank": 3
+              }
+            },
+            {
+              "id": 4,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "Location",
+                "link": "/location",
+                "rank": 4
+              }
+            },
+            {
+              "id": 5,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "Contact",
+                "link": "/contact",
+                "rank": 5
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Support",
+        "position": "Support",
+        "menu_items": {
+          "data": [
+            {
+              "id": 1,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "Contact us",
+                "link": "/contact",
+                "rank": 1
+              }
+            },
+            {
+              "id": 2,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "Location",
+                "link": "/location",
+                "rank": 2
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "London",
+        "country": "UK",
+        "city": "London",
+        "address": "77 Highfield Road London N36 7SB",
+        "phone": "412 444 1124"
+      }
+    }
+  ]
+}

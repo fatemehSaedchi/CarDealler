@@ -2,6 +2,8 @@
 
 # dependencies
 /node_modules
+/mock-backend/node_modules
+/.npm-cache
 /.pnp
 .pnp.js
 .yarn/install-state.gz
