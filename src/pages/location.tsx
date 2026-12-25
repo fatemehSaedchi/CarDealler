@@ -6,7 +6,7 @@ import { useQuery} from "@tanstack/react-query";
 export default function Location() {
 
     const {data: locationData} = useQuery<ApiResponseType<LocationType>>({
-        queryKey: [getLocationApiCall.name, 'locationData'],
+        queryKey: ["getLocationApiCall", 'locationData'],
         queryFn: () => getLocationApiCall()
     })
 
@@ -25,7 +25,7 @@ export default function Location() {
 //     const queryClient = new QueryClient()
 //
 //     await queryClient.prefetchQuery({
-//         queryKey: [getLocationApiCall.name, 'locationData'],
+//         queryKey: ["getLocationApiCall", 'locationData'],
 //         queryFn: () => getLocationApiCall()
 //     })
 //

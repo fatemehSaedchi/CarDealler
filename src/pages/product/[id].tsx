@@ -22,7 +22,7 @@ export default function ProductDetail() {
     const router = useRouter()
     const {id:Id} = router.query
     const {data: CarData, refetch, isPending} = useQuery<ApiSingleResponseType<CarsType>>({
-        queryKey: [getOneCarApi.name, 'carsAllData'],
+        queryKey: ["getOneCarApi", 'carsAllData'],
         queryFn: () => getOneCarApi({populate: ['*'], id: Id}),
         retry: true,
         enabled: !!Id

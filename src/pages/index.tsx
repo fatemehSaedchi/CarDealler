@@ -23,7 +23,7 @@ export default function Home() {
 
     const {data: trendingCarData, isPending: trendingCarPending} = useQuery<ApiResponseType<CarsType>>(
         {
-            queryKey: [getAllCarsApi.name, 'trendingCarData'],
+            queryKey: ["getAllCarsApi", 'trendingCarData'],
             queryFn: () => getAllCarsApi({
                 populate: ['thumbnail', 'car_class', 'car_model'],
                 filters: {
@@ -40,7 +40,7 @@ export default function Home() {
 
     const {data: servicesData, isPending: servicesPending} = useQuery<ApiResponseType<ServicesType>>(
         {
-            queryKey: [getAllServicesApi.name, '3 of'],
+            queryKey: ["getAllServicesApi", '3 of'],
             queryFn: () => getAllServicesApi({
                 populate: ['*'],
                 pagination: {
@@ -51,7 +51,7 @@ export default function Home() {
 
     const {data: ClassicAlbumData, isPending: AlbumPending} = useQuery<ApiResponseType<AlbumType>>(
         {
-            queryKey: [getAllAlbumsApi.name, 'ClassicAlbum'],
+            queryKey: ["getAllAlbumsApi", 'ClassicAlbum'],
             queryFn: () => getAllAlbumsApi({
                 populate: ['*'],
                 filters: {
@@ -63,7 +63,7 @@ export default function Home() {
 
     const {data: SportAlbumData, isPending: SportAlbumPending} = useQuery<ApiResponseType<AlbumType>>(
         {
-            queryKey: [getAllAlbumsApi.name, 'sportAlbum'],
+            queryKey: ["getAllAlbumsApi", 'sportAlbum'],
             queryFn: () => getAllAlbumsApi({
                 populate: ['*'],
                 filters: {
@@ -255,7 +255,7 @@ export default function Home() {
 //
 //
 //     await queryClient.prefetchQuery({
-//         queryKey: [getAllServicesApi.name, '3 of'],
+//         queryKey: ["getAllServicesApi", '3 of'],
 //         queryFn: () => getAllServicesApi({
 //             populate: ['*'],
 //             pagination: {
@@ -265,7 +265,7 @@ export default function Home() {
 //     })
 //
 //     await queryClient.prefetchQuery({
-//         queryKey: [getAllAlbumsApi.name, 'ClassicAlbum'],
+//         queryKey: ["getAllAlbumsApi", 'ClassicAlbum'],
 //         queryFn: () => getAllAlbumsApi({
 //             populate: ['*'],
 //             filters: {
@@ -275,7 +275,7 @@ export default function Home() {
 //     })
 //
 //     await queryClient.prefetchQuery({
-//         queryKey: [getAllAlbumsApi.name, 'sportAlbum'],
+//         queryKey: ["getAllAlbumsApi", 'sportAlbum'],
 //         queryFn: () => getAllAlbumsApi({
 //             populate: ['*'],
 //             filters: {

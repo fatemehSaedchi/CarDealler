@@ -14,7 +14,7 @@ interface Props {
 
 export function MiniFilter({className}: Props) {
     const {data: popularBrandsData} = useQuery({
-        queryKey: [getAllBrandsApi.name + ' popularBrandsData'],
+        queryKey: ["getAllBrandsApi" + ' popularBrandsData'],
         queryFn: () => getAllBrandsApi({
             pagination: {
                 pageSize: 3
@@ -24,12 +24,12 @@ export function MiniFilter({className}: Props) {
 
     const {data: brandsData} = useQuery<ApiResponseType<CarSpecificsType>>({
         queryFn: () => getAllBrandsApi({}),
-        queryKey: [getAllBrandsApi.name]
+        queryKey: ["getAllBrandsApi"]
     });
 
     const {data: classesData} = useQuery<ApiResponseType<CarSpecificsType>>({
         queryFn: () => getAllClassesApi({}),
-        queryKey: [getAllClassesApi.name]
+        queryKey: ["getAllClassesApi"]
     });
 
     const router = useRouter();

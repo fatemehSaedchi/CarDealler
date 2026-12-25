@@ -1,0 +1,3286 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T16:39:10.396Z",
+        "updatedAt": "2024-02-13T12:13:25.398Z",
+        "excerpt": "راو۴ با دوام و کاربردهای متنوع، سواری راحت و فضای بار فراوانی دارد.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 28675,
+        "passenger": 5,
+        "description": "تویوتا راو۴ یک کراس‌اوور شاسی‌بلند کامپکت ساخت ژاپن است. این خودرو در سال ۱۹۹۴ در ژاپن و اروپا معرفی شد و در ژانویه ۱۹۹۶ به بازار آمریکای شمالی راه یافت. راو۴ از پیشگامان کراس‌اوورهای کامپکت بود و فضای بار بیشتر، دید بالاتر، امکان چهارچرخ محرک دائم و فرمان‌پذیری مناسبی دارد. نام آن مخفف عبارتی برای خودروی چهارچرخ محرک تفریحی یا مقاوم و دقیق است، هرچند همه مدل‌ها چهارچرخ محرک نیستند.",
+        "rate": 3.9,
+        "dealCount": "1",
+        "title": "تویوتا راو۴",
+        "thumbnail": {
+          "data": {
+            "id": 13,
+            "attributes": {
+              "name": "RAV_MY22_0052_V001_rDLsjogLtGElk.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 380,
+              "height": 380,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_RAV_MY22_0052_V001_rDLsjogLtGElk.jpg",
+                  "hash": "thumbnail_RAV_MY_22_0052_V001_r_D_Lsjog_Lt_G_Elk_119bb17060",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 8.78,
+                  "url": "/assets/images/cars/toyota-rav4/cover.jpg"
+                }
+              },
+              "hash": "RAV_MY_22_0052_V001_r_D_Lsjog_Lt_G_Elk_119bb17060",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 45.28,
+              "url": "/assets/images/cars/toyota-rav4/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T11:58:59.397Z",
+              "updatedAt": "2024-02-13T11:58:59.397Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "شاسی‌بلند کامپکت"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "title": "تویوتا",
+              "createdAt": "2024-02-12T16:30:28.055Z",
+              "updatedAt": "2024-02-12T16:30:47.392Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "راو۴"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10010,
+              "attributes": {
+                "name": "RAV_MY22_0052_V001_rDLsjogLtGElk.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 380,
+                "height": 380,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_RAV_MY22_0052_V001_rDLsjogLtGElk.jpg",
+                    "hash": "thumbnail_RAV_MY_22_0052_V001_r_D_Lsjog_Lt_G_Elk_119bb17060",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 8.78,
+                    "url": "/assets/images/cars/toyota-rav4/front.jpg"
+                  }
+                },
+                "hash": "RAV_MY_22_0052_V001_r_D_Lsjog_Lt_G_Elk_119bb17060",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 45.28,
+                "url": "/assets/images/cars/toyota-rav4/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T11:58:59.397Z",
+                "updatedAt": "2024-02-13T11:58:59.397Z"
+              }
+            },
+            {
+              "id": 10011,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "hash": "local_0",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-rav4/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                    "hash": "local_0",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-rav4/interior.jpg"
+                  }
+                },
+                "alternativeText": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10012,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "hash": "local_1",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-rav4/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                    "hash": "local_1",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-rav4/rear.jpg"
+                  }
+                },
+                "alternativeText": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-13T11:16:33.014Z",
+        "updatedAt": "2024-02-13T12:39:06.784Z",
+        "excerpt": "هایلندر شاسی‌بلندی جادار با کابین شکیل، امکانات ایمنی مناسب و سواری نرم است.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 39120,
+        "passenger": 8,
+        "description": "تویوتا هایلندر یک شاسی‌بلند خانوادگی سه‌ردیفه، کاربردی و خوش‌فرمان است. سواری نرم، مصرف سوخت مناسب و امکانات استاندارد فراوان دارد. فضای ردیف سوم کمی محدود است و فضای بار پشت آن در مقایسه با برخی رقبا کمتر است.",
+        "rate": 4,
+        "dealCount": "2",
+        "title": "تویوتا هایلندر",
+        "thumbnail": {
+          "data": {
+            "id": 22,
+            "attributes": {
+              "name": "Toyota Highlander.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 500,
+              "height": 333,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Toyota Highlander.jpg",
+                  "hash": "thumbnail_Toyota_Highlander_ac5c5c87ef",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 234,
+                  "height": 156,
+                  "size": 6.59,
+                  "url": "/assets/images/cars/toyota-highlander/cover.jpg"
+                }
+              },
+              "hash": "Toyota_Highlander_ac5c5c87ef",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 12.1,
+              "url": "/assets/images/cars/toyota-highlander/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:37:21.658Z",
+              "updatedAt": "2024-02-13T12:37:21.658Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 2,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "شاسی‌بلند متوسط"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "title": "تویوتا",
+              "createdAt": "2024-02-12T16:30:28.055Z",
+              "updatedAt": "2024-02-12T16:30:47.392Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 2,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "هایلندر"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10020,
+              "attributes": {
+                "name": "Toyota Highlander.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 500,
+                "height": 333,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Toyota Highlander.jpg",
+                    "hash": "thumbnail_Toyota_Highlander_ac5c5c87ef",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 234,
+                    "height": 156,
+                    "size": 6.59,
+                    "url": "/assets/images/cars/toyota-highlander/front.jpg"
+                  }
+                },
+                "hash": "Toyota_Highlander_ac5c5c87ef",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 12.1,
+                "url": "/assets/images/cars/toyota-highlander/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:37:21.658Z",
+                "updatedAt": "2024-02-13T12:37:21.658Z"
+              }
+            },
+            {
+              "id": 10021,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "hash": "local_1",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-highlander/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                    "hash": "local_1",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-highlander/interior.jpg"
+                  }
+                },
+                "alternativeText": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10022,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "hash": "local_2",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-highlander/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                    "hash": "local_2",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-highlander/rear.jpg"
+                  }
+                },
+                "alternativeText": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-13T11:19:13.436Z",
+        "updatedAt": "2024-02-13T12:46:24.659Z",
+        "excerpt": "فوررانر به توانایی آفرود و دوام بالای خود مشهور است.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 42100,
+        "passenger": 7,
+        "description": "تویوتا فوررانر شاسی‌بلندی مقاوم با ساختار وانت‌محور است که توانایی آفرود و کاربردهای متنوع دارد. پیکربندی‌های گوناگون و فضای بار انعطاف‌پذیر، به‌ویژه با کف کشویی سفارشی، برای نیازهای مختلف مناسب‌اند. کیفیت سواری آن در مقایسه با کراس‌اوورهای جدید چندان نرم نیست، اما تا هفت سرنشین را جا می‌دهد و برای ماجراجویی و علاقه‌مندان به طراحی کلاسیک مناسب است.",
+        "rate": 3.8,
+        "dealCount": "3",
+        "title": "تویوتا فوررانر",
+        "thumbnail": {
+          "data": {
+            "id": 25,
+            "attributes": {
+              "name": "Toyota 4Runner.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 600,
+              "height": 400,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Toyota 4Runner.jpg",
+                  "hash": "thumbnail_Toyota_4_Runner_89e791b72d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 234,
+                  "height": 156,
+                  "size": 7.28,
+                  "url": "/assets/images/cars/toyota-4runner/cover.jpg"
+                },
+                "small": {
+                  "name": "small_Toyota 4Runner.jpg",
+                  "hash": "small_Toyota_4_Runner_89e791b72d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 500,
+                  "height": 333,
+                  "size": 24.36,
+                  "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                }
+              },
+              "hash": "Toyota_4_Runner_89e791b72d",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 16.15,
+              "url": "/assets/images/cars/toyota-4runner/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:44:29.185Z",
+              "updatedAt": "2024-02-13T12:44:29.185Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 2,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "شاسی‌بلند متوسط"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "title": "تویوتا",
+              "createdAt": "2024-02-12T16:30:28.055Z",
+              "updatedAt": "2024-02-12T16:30:47.392Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 3,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "فوررانر"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10030,
+              "attributes": {
+                "name": "Toyota 4Runner.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 600,
+                "height": 400,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Toyota 4Runner.jpg",
+                    "hash": "thumbnail_Toyota_4_Runner_89e791b72d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 234,
+                    "height": 156,
+                    "size": 7.28,
+                    "url": "/assets/images/cars/toyota-4runner/front.jpg"
+                  },
+                  "small": {
+                    "name": "small_Toyota 4Runner.jpg",
+                    "hash": "small_Toyota_4_Runner_89e791b72d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 500,
+                    "height": 333,
+                    "size": 24.36,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  }
+                },
+                "hash": "Toyota_4_Runner_89e791b72d",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 16.15,
+                "url": "/assets/images/cars/toyota-4runner/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:44:29.185Z",
+                "updatedAt": "2024-02-13T12:44:29.185Z"
+              }
+            },
+            {
+              "id": 10031,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "hash": "local_2",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-4runner/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                    "hash": "local_2",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-4runner/interior.jpg"
+                  }
+                },
+                "alternativeText": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10032,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "hash": "local_3",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-4runner/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                    "hash": "local_3",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-4runner/rear.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-13T11:20:20.413Z",
+        "updatedAt": "2024-02-13T12:21:06.217Z",
+        "excerpt": "سکویا با موتور قدرتمند هشت سیلندر و کابین جادار برای خانواده‌های پرجمعیت و یدک‌کشی مناسب است.",
+        "fuel": {
+          "data": {
+            "id": 3,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "هیبریدی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 63125,
+        "passenger": 8,
+        "description": "تویوتا سکویا ۲۰۲۴ با قیمت پایه ۶۳٬۱۲۵ دلار عرضه شد. پیشرانه هیبریدی V6 توئین‌توربو iForce MAX با توان ۴۳۷ اسب بخار آن را برای حمل بار و یدک‌کشی مناسب می‌کند. کابین امکانات فناوری متنوعی دارد، اما ردیف سوم بیشتر برای کودکان مناسب است. فضای بار پشت ردیف سوم محدود است و با خواباندن صندلی‌ها کف بار ناهموار می‌شود. رقبایی مانند شورولت تاهو و فورد اکسپدیشن از نظر کاربردپذیری و انعطاف فضای بیشتری ارائه می‌دهند.",
+        "rate": 3.5,
+        "dealCount": "4",
+        "title": "تویوتا سکویا",
+        "thumbnail": {
+          "data": {
+            "id": 16,
+            "attributes": {
+              "name": "SEQ_MY23_0001_V002_ZH6MPmDUtQPAEsNUDomtnukp_m0.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 380,
+              "height": 380,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_SEQ_MY23_0001_V002_ZH6MPmDUtQPAEsNUDomtnukp_m0.jpg",
+                  "hash": "thumbnail_SEQ_MY_23_0001_V002_ZH_6_M_Pm_D_Ut_QPA_Es_NU_Domtnukp_m0_a09f8d9696",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 6.04,
+                  "url": "/assets/images/cars/toyota-sequoia/cover.jpg"
+                }
+              },
+              "hash": "SEQ_MY_23_0001_V002_ZH_6_M_Pm_D_Ut_QPA_Es_NU_Domtnukp_m0_a09f8d9696",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 23.8,
+              "url": "/assets/images/cars/toyota-sequoia/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:15:48.136Z",
+              "updatedAt": "2024-02-13T12:15:48.136Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 5,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "شاسی‌بلند بزرگ"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "title": "تویوتا",
+              "createdAt": "2024-02-12T16:30:28.055Z",
+              "updatedAt": "2024-02-12T16:30:47.392Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "سکویا"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10040,
+              "attributes": {
+                "name": "SEQ_MY23_0001_V002_ZH6MPmDUtQPAEsNUDomtnukp_m0.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 380,
+                "height": 380,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_SEQ_MY23_0001_V002_ZH6MPmDUtQPAEsNUDomtnukp_m0.jpg",
+                    "hash": "thumbnail_SEQ_MY_23_0001_V002_ZH_6_M_Pm_D_Ut_QPA_Es_NU_Domtnukp_m0_a09f8d9696",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 6.04,
+                    "url": "/assets/images/cars/toyota-sequoia/front.jpg"
+                  }
+                },
+                "hash": "SEQ_MY_23_0001_V002_ZH_6_M_Pm_D_Ut_QPA_Es_NU_Domtnukp_m0_a09f8d9696",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 23.8,
+                "url": "/assets/images/cars/toyota-sequoia/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:15:48.136Z",
+                "updatedAt": "2024-02-13T12:15:48.136Z"
+              }
+            },
+            {
+              "id": 10041,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "hash": "local_3",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-sequoia/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                    "hash": "local_3",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-sequoia/interior.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10042,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "hash": "local_4",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/toyota-sequoia/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                    "hash": "local_4",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/toyota-sequoia/rear.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "createdAt": "2024-02-13T11:21:30.981Z",
+        "updatedAt": "2024-02-13T12:51:51.441Z",
+        "excerpt": "هوندا سی‌آر‌وی به مصرف سوخت مناسب و فضای داخلی جادار شناخته می‌شود.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 29500,
+        "passenger": 5,
+        "description": "هوندا سی‌آر‌وی شاسی‌بلندی کوچک با سواری نرم و راحت، فضای نگهداری فراوان و امکانات فناوری مفید است. نسخه جدید آن ترکیبی از آسایش، کاربردپذیری و انعطاف‌پذیری ارائه می‌دهد. با وجود پیشرفت رقبایی مانند هیوندای توسان، کیا اسپورتیج و مزدا CX-50، سی‌آر‌وی همچنان از معیارهای این کلاس است.",
+        "rate": 4.1,
+        "dealCount": null,
+        "title": "هوندا سی‌آر‌وی",
+        "thumbnail": {
+          "data": {
+            "id": 28,
+            "attributes": {
+              "name": "Honda CR-V.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 262,
+              "height": 148,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Honda CR-V.jpg",
+                  "hash": "thumbnail_Honda_CR_V_03f420c78c",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 245,
+                  "height": 138,
+                  "size": 6.42,
+                  "url": "/assets/images/cars/honda-cr-v/cover.jpg"
+                }
+              },
+              "hash": "Honda_CR_V_03f420c78c",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 6.35,
+              "url": "/assets/images/cars/honda-cr-v/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:50:39.348Z",
+              "updatedAt": "2024-02-13T12:50:39.348Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "شاسی‌بلند کامپکت"
+            }
+          }
+        },
+        "Trending": true,
+        "car_brand": {
+          "data": {
+            "id": 2,
+            "attributes": {
+              "title": "هوندا",
+              "createdAt": "2024-02-13T10:35:27.093Z",
+              "updatedAt": "2024-02-13T10:35:27.093Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 5,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "سی‌آر‌وی"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10050,
+              "attributes": {
+                "name": "Honda CR-V.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 262,
+                "height": 148,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Honda CR-V.jpg",
+                    "hash": "thumbnail_Honda_CR_V_03f420c78c",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 245,
+                    "height": 138,
+                    "size": 6.42,
+                    "url": "/assets/images/cars/honda-cr-v/front.jpg"
+                  }
+                },
+                "hash": "Honda_CR_V_03f420c78c",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 6.35,
+                "url": "/assets/images/cars/honda-cr-v/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:50:39.348Z",
+                "updatedAt": "2024-02-13T12:50:39.348Z"
+              }
+            },
+            {
+              "id": 10051,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "hash": "local_4",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/honda-cr-v/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                    "hash": "local_4",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/honda-cr-v/interior.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10052,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "hash": "local_5",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/honda-cr-v/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                    "hash": "local_5",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/honda-cr-v/rear.jpg"
+                  }
+                },
+                "alternativeText": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "createdAt": "2024-02-13T11:23:07.389Z",
+        "updatedAt": "2024-02-13T13:27:07.548Z",
+        "excerpt": "فورد اف‌۱۵۰ به ظرفیت یدک‌کشی و ساختار مقاوم شهرت دارد.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 33835,
+        "passenger": 6,
+        "description": "فورد اف‌۱۵۰ یک وانت بزرگ و چندمنظوره است. موتورهای قدرتمند و فناوری‌های هوشمند آن نیازهای گوناگون روزمره و کاری را پوشش می‌دهند. برق داخلی سفارشی و سطح کار روی درِ قسمت بار به بهره‌وری کمک می‌کنند. مدل هیبریدی پاوربوست ۲۰۲۳ عملکرد قدرتمند را با توانایی‌های شناخته‌شده این وانت ترکیب می‌کند.",
+        "rate": 4.4,
+        "dealCount": null,
+        "title": "فورد اف‌۱۵۰",
+        "thumbnail": {
+          "data": {
+            "id": 31,
+            "attributes": {
+              "name": "Ford F-150.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 331,
+              "height": 234,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Ford F-150.jpg",
+                  "hash": "thumbnail_Ford_F_150_83751248c9",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 221,
+                  "height": 156,
+                  "size": 9.23,
+                  "url": "/assets/images/cars/ford-f-150/cover.jpg"
+                }
+              },
+              "hash": "Ford_F_150_83751248c9",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 17.55,
+              "url": "/assets/images/cars/ford-f-150/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T13:04:06.771Z",
+              "updatedAt": "2024-02-13T13:04:06.771Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "شاسی‌بلند کامپکت"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 3,
+            "attributes": {
+              "title": "فورد",
+              "createdAt": "2024-02-13T10:36:01.548Z",
+              "updatedAt": "2024-02-13T10:36:01.548Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 6,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اف‌۱۵۰"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10060,
+              "attributes": {
+                "name": "Ford F-150.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 331,
+                "height": 234,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Ford F-150.jpg",
+                    "hash": "thumbnail_Ford_F_150_83751248c9",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 221,
+                    "height": 156,
+                    "size": 9.23,
+                    "url": "/assets/images/cars/ford-f-150/front.jpg"
+                  }
+                },
+                "hash": "Ford_F_150_83751248c9",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 17.55,
+                "url": "/assets/images/cars/ford-f-150/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T13:04:06.771Z",
+                "updatedAt": "2024-02-13T13:04:06.771Z"
+              }
+            },
+            {
+              "id": 10061,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "hash": "local_5",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/ford-f-150/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                    "hash": "local_5",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/ford-f-150/interior.jpg"
+                  }
+                },
+                "alternativeText": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10062,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "hash": "local_6",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/ford-f-150/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                    "hash": "local_6",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/ford-f-150/rear.jpg"
+                  }
+                },
+                "alternativeText": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "createdAt": "2024-02-13T11:24:10.443Z",
+        "updatedAt": "2024-02-13T12:30:46.245Z",
+        "excerpt": "مالیبو سواری نرم و کابینی راحت و شکیل ارائه می‌دهد.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 25000,
+        "passenger": 5,
+        "description": "شورولت مالیبو ۲۰۲۴ یک سدان متوسط راحت با مصرف سوخت مناسب است، اما از نظر امکانات، عملکرد موتور و کیفیت کابین از بسیاری رقبا عقب‌تر است. فضای داخلی جادار است و سواری مصرف اقتصادی دارد، هرچند طراحی کابین قدیمی به نظر می‌رسد. هوندا آکورد و کیا K5 گزینه‌های جدیدتری با فناوری، امکانات رفاهی و ایمنی بیشتر هستند.",
+        "rate": 3.6,
+        "dealCount": null,
+        "title": "شورولت مالیبو",
+        "thumbnail": {
+          "data": {
+            "id": 19,
+            "attributes": {
+              "name": "2024_Chevrolet_Malibu_6.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 960,
+              "height": 720,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_2024_Chevrolet_Malibu_6.jpg",
+                  "hash": "thumbnail_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 208,
+                  "height": 156,
+                  "size": 5.09,
+                  "url": "/assets/images/cars/chevrolet-malibu/cover.jpg"
+                },
+                "medium": {
+                  "name": "medium_2024_Chevrolet_Malibu_6.jpg",
+                  "hash": "medium_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 750,
+                  "height": 563,
+                  "size": 36.95,
+                  "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                },
+                "small": {
+                  "name": "small_2024_Chevrolet_Malibu_6.jpg",
+                  "hash": "small_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 500,
+                  "height": 375,
+                  "size": 19.17,
+                  "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                }
+              },
+              "hash": "2024_Chevrolet_Malibu_6_4ceeb8b49d",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 53.87,
+              "url": "/assets/images/cars/chevrolet-malibu/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T12:28:34.468Z",
+              "updatedAt": "2024-02-13T12:28:34.468Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "شاسی‌بلند کامپکت"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "title": "شورولت",
+              "createdAt": "2024-02-13T10:36:45.891Z",
+              "updatedAt": "2024-02-13T10:36:45.891Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "مالیبو"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10070,
+              "attributes": {
+                "name": "2024_Chevrolet_Malibu_6.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 960,
+                "height": 720,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_2024_Chevrolet_Malibu_6.jpg",
+                    "hash": "thumbnail_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 208,
+                    "height": 156,
+                    "size": 5.09,
+                    "url": "/assets/images/cars/chevrolet-malibu/front.jpg"
+                  },
+                  "medium": {
+                    "name": "medium_2024_Chevrolet_Malibu_6.jpg",
+                    "hash": "medium_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 750,
+                    "height": 563,
+                    "size": 36.95,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  },
+                  "small": {
+                    "name": "small_2024_Chevrolet_Malibu_6.jpg",
+                    "hash": "small_2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 500,
+                    "height": 375,
+                    "size": 19.17,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  }
+                },
+                "hash": "2024_Chevrolet_Malibu_6_4ceeb8b49d",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 53.87,
+                "url": "/assets/images/cars/chevrolet-malibu/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T12:28:34.468Z",
+                "updatedAt": "2024-02-13T12:28:34.468Z"
+              }
+            },
+            {
+              "id": 10071,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "hash": "local_6",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/chevrolet-malibu/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                    "hash": "local_6",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/chevrolet-malibu/interior.jpg"
+                  }
+                },
+                "alternativeText": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10072,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "hash": "local_7",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/chevrolet-malibu/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                    "hash": "local_7",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/chevrolet-malibu/rear.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "createdAt": "2024-02-13T11:25:26.336Z",
+        "updatedAt": "2024-02-13T13:13:36.501Z",
+        "excerpt": "بی‌ام‌و سری ۵ عملکرد و تجمل را با انتخاب‌های متنوع موتور ترکیب می‌کند.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 55195,
+        "passenger": 5,
+        "description": "بی‌ام‌و سری ۵ مدل ۲۰۲۴ خودرویی مدیریتی با کابین جادار، آرام و لوکس است. گزینه‌های پیشرانه از مدل‌های کم‌مصرف تا موتور هشت سیلندر پرقدرت را در بر می‌گیرند. طراحی این مدل برای سال ۲۰۲۴ کاملاً بازنگری شده و ظاهر تیزتر و فناوری‌های ارتقایافته آن با آئودی A6، جنسیس G80 و مرسدس بنز کلاس E رقابت می‌کند.",
+        "rate": 4.1,
+        "dealCount": null,
+        "title": "بی‌ام‌و سری ۵",
+        "thumbnail": {
+          "data": {
+            "id": 34,
+            "attributes": {
+              "name": "BMW 5 Series.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 262,
+              "height": 174,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_BMW 5 Series.jpg",
+                  "hash": "thumbnail_BMW_5_Series_88649e9df6",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 235,
+                  "height": 156,
+                  "size": 5.22,
+                  "url": "/assets/images/cars/bmw-5-series/cover.jpg"
+                }
+              },
+              "hash": "BMW_5_Series_88649e9df6",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 5.55,
+              "url": "/assets/images/cars/bmw-5-series/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T13:11:49.995Z",
+              "updatedAt": "2024-02-13T13:11:49.995Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "خودروی لوکس"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 6,
+            "attributes": {
+              "title": "بی‌ام‌و",
+              "createdAt": "2024-02-13T11:03:16.515Z",
+              "updatedAt": "2024-02-13T11:03:16.515Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 8,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "سری ۵"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10080,
+              "attributes": {
+                "name": "BMW 5 Series.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 262,
+                "height": 174,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_BMW 5 Series.jpg",
+                    "hash": "thumbnail_BMW_5_Series_88649e9df6",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 235,
+                    "height": 156,
+                    "size": 5.22,
+                    "url": "/assets/images/cars/bmw-5-series/front.jpg"
+                  }
+                },
+                "hash": "BMW_5_Series_88649e9df6",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 5.55,
+                "url": "/assets/images/cars/bmw-5-series/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T13:11:49.995Z",
+                "updatedAt": "2024-02-13T13:11:49.995Z"
+              }
+            },
+            {
+              "id": 10081,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "hash": "local_7",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/bmw-5-series/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                    "hash": "local_7",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/bmw-5-series/interior.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10082,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "hash": "local_8",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/bmw-5-series/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                    "hash": "local_8",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/bmw-5-series/rear.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "attributes": {
+        "createdAt": "2024-02-13T11:26:55.938Z",
+        "updatedAt": "2024-02-13T13:29:04.307Z",
+        "excerpt": "مرسدس بنز جی‌ال‌سی کابینی لوکس، سواری نرم و قدرت مناسبی دارد.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 48600,
+        "passenger": 5,
+        "description": "مرسدس بنز GLC مدل ۲۰۲۴ شاسی‌بلندی لوکس و کامپکت با پیشرانه نرم و کم‌مصرف، کابین شکیل و امکانات فناوری مفید است. در مقایسه با برخی رقبا رفتار اسپرت کمتری دارد، اما آسایش و کاربردپذیری بالایی ارائه می‌دهد. GLC300 موتور چهار سیلندر توربو با توان ۲۵۵ اسب بخار دارد و به صورت دیفرانسیل عقب یا چهارچرخ محرک عرضه می‌شود.",
+        "rate": 4,
+        "dealCount": null,
+        "title": "مرسدس بنز جی‌ال‌سی",
+        "thumbnail": {
+          "data": {
+            "id": 37,
+            "attributes": {
+              "name": "2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 640,
+              "height": 639,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                  "hash": "thumbnail_2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 7.14,
+                  "url": "/assets/images/cars/mercedes-benz-glc/cover.jpg"
+                },
+                "small": {
+                  "name": "small_2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                  "hash": "small_2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 500,
+                  "height": 499,
+                  "size": 55.21,
+                  "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                }
+              },
+              "hash": "2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 81.93,
+              "url": "/assets/images/cars/mercedes-benz-glc/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T13:18:01.420Z",
+              "updatedAt": "2024-02-13T13:18:01.420Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 3,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "شاسی‌بلند لوکس کامپکت"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "title": "مرسدس بنز",
+              "createdAt": "2024-02-13T11:13:23.350Z",
+              "updatedAt": "2024-02-13T11:13:23.350Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 9,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "جی‌ال‌سی"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10090,
+              "attributes": {
+                "name": "2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 640,
+                "height": 639,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                    "hash": "thumbnail_2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 7.14,
+                    "url": "/assets/images/cars/mercedes-benz-glc/front.jpg"
+                  },
+                  "small": {
+                    "name": "small_2023-mercedes-benz-glc-class-plug-in-hybrid-110-1654031647.jpg",
+                    "hash": "small_2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 500,
+                    "height": 499,
+                    "size": 55.21,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  }
+                },
+                "hash": "2023_mercedes_benz_glc_class_plug_in_hybrid_110_1654031647_7a02121c76",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 81.93,
+                "url": "/assets/images/cars/mercedes-benz-glc/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T13:18:01.420Z",
+                "updatedAt": "2024-02-13T13:18:01.420Z"
+              }
+            },
+            {
+              "id": 10091,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "hash": "local_8",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/mercedes-benz-glc/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                    "hash": "local_8",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/mercedes-benz-glc/interior.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10092,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "hash": "local_9",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/mercedes-benz-glc/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                    "hash": "local_9",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/mercedes-benz-glc/rear.jpg"
+                  }
+                },
+                "alternativeText": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "attributes": {
+        "createdAt": "2024-02-13T11:28:04.923Z",
+        "updatedAt": "2024-02-13T13:26:04.701Z",
+        "excerpt": "آئودی A4 عملکرد، تجمل و فناوری پیشرفته را در کنار هم ارائه می‌دهد.",
+        "fuel": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "بنزینی"
+            }
+          }
+        },
+        "transmition": "اتوماتیک",
+        "price": 41200,
+        "passenger": 5,
+        "description": "آئودی A4 مدل ۲۰۲۴ یک سدان لوکس با طراحی به‌روز و امکانات فناوری بیشتر است. چهارچرخ محرک کواترو به‌صورت استاندارد، موتور ۲۶۱ اسب بخاری و مصرف ۳۰ مایل بر گالن دارد. ظاهر آن آرام‌تر از برخی رقباست، اما عملکرد، کیفیت ساخت و فناوری مناسبی در برابر قیمت ارائه می‌دهد. موتورهای چهار سیلندر توربو و چهارچرخ محرک به فرمان‌پذیری متعادل و چسبندگی در شرایط نامساعد کمک می‌کنند. کابین با مواد مرغوب ساخته شده و A4 همچنان گزینه‌ای جدی در کلاس سدان لوکس کامپکت است.",
+        "rate": 4,
+        "dealCount": null,
+        "title": "آئودی A4",
+        "thumbnail": {
+          "data": {
+            "id": 40,
+            "attributes": {
+              "name": "Audi A4.jpg",
+              "alternativeText": null,
+              "caption": null,
+              "width": 284,
+              "height": 234,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Audi A4.jpg",
+                  "hash": "thumbnail_Audi_A4_86db4da832",
+                  "ext": ".jpg",
+                  "mime": "image/jpeg",
+                  "path": null,
+                  "width": 189,
+                  "height": 156,
+                  "size": 6.18,
+                  "url": "/assets/images/cars/audi-a4/cover.jpg"
+                }
+              },
+              "hash": "Audi_A4_86db4da832",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "size": 11.19,
+              "url": "/assets/images/cars/audi-a4/cover.jpg",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-02-13T13:24:47.637Z",
+              "updatedAt": "2024-02-13T13:24:47.637Z"
+            }
+          }
+        },
+        "car_class": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "خودروی لوکس"
+            }
+          }
+        },
+        "Trending": false,
+        "car_brand": {
+          "data": {
+            "id": 5,
+            "attributes": {
+              "title": "آئودی",
+              "createdAt": "2024-02-13T10:38:17.915Z",
+              "updatedAt": "2024-02-13T10:40:25.530Z"
+            }
+          }
+        },
+        "car_model": {
+          "data": {
+            "id": 10,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "A4"
+            }
+          }
+        },
+        "transition": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "title": "اتوماتیک"
+            }
+          }
+        },
+        "gallery": {
+          "data": [
+            {
+              "id": 10100,
+              "attributes": {
+                "name": "Audi A4.jpg",
+                "alternativeText": null,
+                "caption": null,
+                "width": 284,
+                "height": 234,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Audi A4.jpg",
+                    "hash": "thumbnail_Audi_A4_86db4da832",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 189,
+                    "height": 156,
+                    "size": 6.18,
+                    "url": "/assets/images/cars/audi-a4/front.jpg"
+                  }
+                },
+                "hash": "Audi_A4_86db4da832",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 11.19,
+                "url": "/assets/images/cars/audi-a4/front.jpg",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-02-13T13:24:47.637Z",
+                "updatedAt": "2024-02-13T13:24:47.637Z"
+              }
+            },
+            {
+              "id": 10101,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "hash": "local_0",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/audi-a4/interior.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                    "hash": "local_0",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/audi-a4/interior.jpg"
+                  }
+                },
+                "alternativeText": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 10102,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "hash": "local_1",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/cars/audi-a4/rear.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                    "hash": "local_1",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/cars/audi-a4/rear.jpg"
+                  }
+                },
+                "alternativeText": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "paragraph",
+            "format": "plain",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "صندلی‌های راحت و فضای داخلی مدرن."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "car-brands": [
+    {
+      "id": 1,
+      "attributes": {
+        "title": "تویوتا",
+        "createdAt": "2024-02-12T16:30:28.055Z",
+        "updatedAt": "2024-02-12T16:30:47.392Z"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "title": "هوندا",
+        "createdAt": "2024-02-13T10:35:27.093Z",
+        "updatedAt": "2024-02-13T10:35:27.093Z"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "title": "فورد",
+        "createdAt": "2024-02-13T10:36:01.548Z",
+        "updatedAt": "2024-02-13T10:36:01.548Z"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "title": "شورولت",
+        "createdAt": "2024-02-13T10:36:45.891Z",
+        "updatedAt": "2024-02-13T10:36:45.891Z"
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "title": "آئودی",
+        "createdAt": "2024-02-13T10:38:17.915Z",
+        "updatedAt": "2024-02-13T10:40:25.530Z"
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "title": "بی‌ام‌و",
+        "createdAt": "2024-02-13T11:03:16.515Z",
+        "updatedAt": "2024-02-13T11:03:16.515Z"
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "title": "مرسدس بنز",
+        "createdAt": "2024-02-13T11:13:23.350Z",
+        "updatedAt": "2024-02-13T11:13:23.350Z"
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "title": "پورشه",
+        "createdAt": "2024-02-14T15:34:36.378Z",
+        "updatedAt": "2024-02-14T15:34:36.378Z"
+      }
+    },
+    {
+      "id": 9,
+      "attributes": {
+        "title": "نیسان",
+        "createdAt": "2024-02-14T15:41:18.871Z",
+        "updatedAt": "2024-02-14T15:41:18.871Z"
+      }
+    },
+    {
+      "id": 10,
+      "attributes": {
+        "title": "جگوار",
+        "createdAt": "2024-02-14T15:55:50.596Z",
+        "updatedAt": "2024-02-14T15:55:50.596Z"
+      }
+    }
+  ],
+  "car-classes": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "شاسی‌بلند کامپکت"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "شاسی‌بلند متوسط"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "شاسی‌بلند لوکس کامپکت"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "خودروی لوکس"
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "شاسی‌بلند بزرگ"
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "سدان"
+      }
+    }
+  ],
+  "car-models": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "راو۴"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "هایلندر"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "فوررانر"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "سکویا"
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "سی‌آر‌وی"
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "اف‌۱۵۰"
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "مالیبو"
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "سری ۵"
+      }
+    },
+    {
+      "id": 9,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "جی‌ال‌سی"
+      }
+    },
+    {
+      "id": 10,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "A4"
+      }
+    }
+  ],
+  "fuels": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "بنزینی"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "دیزلی"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "هیبریدی"
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "برقی"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "اتوماتیک"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "دستی"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "سی‌وی‌تی"
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "icon": "icon-star-full",
+        "title": "جستجو",
+        "text": "با خدمات حرفه‌ای ما خودروی مناسب را آسان‌تر انتخاب کنید."
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "icon": "icon-Vector",
+        "title": "به‌روزرسانی",
+        "text": "با خدمات حرفه‌ای ما خودروی مناسب را آسان‌تر انتخاب کنید."
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "icon": "icon-shield",
+        "title": "مطمئن",
+        "text": "با خدمات حرفه‌ای ما خودروی مناسب را آسان‌تر انتخاب کنید."
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "icon": "icon-Vector",
+        "title": "ارائه خدمات",
+        "text": "با خدمات حرفه‌ای ما خودروی مناسب را آسان‌تر انتخاب کنید."
+      }
+    }
+  ],
+  "team-members": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "تامی هنک",
+        "image": {
+          "data": {
+            "id": 500,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/craig-mckay-jmURdhtm7Ng-unsplash.jpg",
+              "name": "Tommy Hank",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "امیلیا جانسون",
+        "image": {
+          "data": {
+            "id": 501,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/batel-studio-ttSRjiYG_WM-unsplash.jpg",
+              "name": "Emilia Johnson",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "مارک استیون",
+        "image": {
+          "data": {
+            "id": 502,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/ian-dooley-d1UPkiFd04A-unsplash.jpg",
+              "name": "Mark Steven",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "سیندی استارک",
+        "image": {
+          "data": {
+            "id": 503,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/christina-wocintechchat-com-0Zx1bDv5BNY-unsplash.jpg",
+              "name": "Cindy Stark",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "واندا هوملز",
+        "image": {
+          "data": {
+            "id": 504,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/stefan-stefancik-QXevDflbl8A-unsplash.jpg",
+              "name": "Wanda Hummels",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "دیوید لی",
+        "image": {
+          "data": {
+            "id": 505,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/joseph-gonzalez-iFgRcqHznqg-unsplash.jpg",
+              "name": "David Lee",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "فرانکلین مک‌گود",
+        "image": {
+          "data": {
+            "id": 506,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/leilani-angel-K84vnnzxmTQ-unsplash.jpg",
+              "name": "Franklin Mc. Good",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "جیمز رودریگز",
+        "image": {
+          "data": {
+            "id": 507,
+            "attributes": {
+              "createdAt": "2024-02-12T12:00:00.000Z",
+              "updatedAt": "2024-02-12T12:00:00.000Z",
+              "url": "/assets/images/about/vicky-hladynets-C8Ta0gwPbQg-unsplash.jpg",
+              "name": "James Rodriguez",
+              "width": 600,
+              "height": 400
+            }
+          }
+        }
+      }
+    }
+  ],
+  "albums": [
+    {
+      "id": 1,
+      "attributes": {
+        "title": "classicCars",
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "Images": {
+          "data": [
+            {
+              "id": 100,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "hash": "local_0",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                    "hash": "local_0",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/alain-gehri-w77TcvuhtWE-unsplash01.jpg"
+                  }
+                },
+                "alternativeText": "alain-gehri-w77TcvuhtWE-unsplash01.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 101,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "hash": "local_1",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                    "hash": "local_1",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/alec-jones-WDsmqzxy8Ig-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 102,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "hash": "local_2",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                    "hash": "local_2",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/andre-tan-c0L4tPfaXJo-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "andre-tan-c0L4tPfaXJo-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 103,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "hash": "local_3",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                    "hash": "local_3",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/bradley-dunn-qijkjkJm63c-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 104,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "hash": "local_4",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                    "hash": "local_4",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/bradley-dunn-qijkjkJm63c-unsplash11.jpg"
+                  }
+                },
+                "alternativeText": "bradley-dunn-qijkjkJm63c-unsplash11.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "title": "sportCars",
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "Images": {
+          "data": [
+            {
+              "id": 105,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "hash": "local_5",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                    "hash": "local_5",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/dillon-kydd-SHXCj2Syo7c-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "dillon-kydd-SHXCj2Syo7c-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 106,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "hash": "local_6",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                    "hash": "local_6",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/robin-vet-q6LFMQ6wVZ0-unsplash1.jpg"
+                  }
+                },
+                "alternativeText": "robin-vet-q6LFMQ6wVZ0-unsplash1.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 107,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "hash": "local_7",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                    "hash": "local_7",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/serjan-midili--tMDG1xRhnQ-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili--tMDG1xRhnQ-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 108,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "hash": "local_8",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                    "hash": "local_8",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/serjan-midili-8iZdhhP5bwg-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "serjan-midili-8iZdhhP5bwg-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            },
+            {
+              "id": 109,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "name": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "hash": "local_9",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "path": null,
+                "width": 800,
+                "height": 600,
+                "size": 0,
+                "url": "/assets/images/wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "formats": {
+                  "thumbnail": {
+                    "name": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                    "hash": "local_9",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 800,
+                    "height": 600,
+                    "size": 0,
+                    "url": "/assets/images/wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg"
+                  }
+                },
+                "alternativeText": "wolfgang-rottmann-MNnzM5rk5sc-unsplash.jpg",
+                "caption": null,
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "menus": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "main menu",
+        "position": "main menu",
+        "menu_items": {
+          "data": [
+            {
+              "id": 1,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "خانه",
+                "link": "/",
+                "rank": 1
+              }
+            },
+            {
+              "id": 2,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "محصولات",
+                "link": "/products",
+                "rank": 2
+              }
+            },
+            {
+              "id": 3,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "درباره ما",
+                "link": "/about",
+                "rank": 3
+              }
+            },
+            {
+              "id": 4,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "نشانی",
+                "link": "/location",
+                "rank": 4
+              }
+            },
+            {
+              "id": 5,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "تماس",
+                "link": "/contact",
+                "rank": 5
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "Support",
+        "position": "Support",
+        "menu_items": {
+          "data": [
+            {
+              "id": 1,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "تماس با ما",
+                "link": "/contact",
+                "rank": 1
+              }
+            },
+            {
+              "id": 2,
+              "attributes": {
+                "createdAt": "2024-02-12T12:00:00.000Z",
+                "updatedAt": "2024-02-12T12:00:00.000Z",
+                "title": "نشانی",
+                "link": "/location",
+                "rank": 2
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "id": 1,
+      "attributes": {
+        "createdAt": "2024-02-12T12:00:00.000Z",
+        "updatedAt": "2024-02-12T12:00:00.000Z",
+        "title": "لندن",
+        "country": "بریتانیا",
+        "city": "لندن",
+        "address": "لندن، خیابان هایفیلد، پلاک ۷۷، N36 7SB",
+        "phone": "412 444 1124"
+      }
+    }
+  ]
+}

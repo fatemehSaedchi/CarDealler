@@ -7,14 +7,14 @@ import {getAllServicesApi, getAllTeamMembersApi} from "@/api";
 export default function About() {
 
     const {data: servicesData} = useQuery<ApiResponseType<ServicesType>>({
-        queryKey: [getAllServicesApi.name],
+        queryKey: ["getAllServicesApi"],
         queryFn: ()=> getAllServicesApi({
             populate: ['*']
         })
     })
 
     const {data: TeamData} = useQuery<ApiResponseType<TeamMemberType>>({
-        queryKey: [getAllTeamMembersApi.name],
+        queryKey: ["getAllTeamMembersApi"],
         queryFn: ()=>getAllTeamMembersApi({
             populate: ['*']
         })
@@ -70,14 +70,14 @@ export default function About() {
 //     const queryClient = new QueryClient()
 //
 //     await queryClient.prefetchQuery({
-//         queryKey: [getAllServicesApi.name],
+//         queryKey: ["getAllServicesApi"],
 //         queryFn: () => getAllServicesApi({
 //             populate: ['*']
 //         })
 //     })
 //
 //     await queryClient.prefetchQuery({
-//         queryKey: [getAllTeamMembersApi.name],
+//         queryKey: ["getAllTeamMembersApi"],
 //         queryFn: () => getAllTeamMembersApi({
 //             populate: ['*']
 //         })

@@ -40,22 +40,22 @@ export function Filter({ mobileFilter, setMobileFilter }: Props) {
 
     const { data: brandsData } = useQuery<ApiResponseType<CarSpecificsType>>({
         queryFn: () => getAllBrandsApi({}),
-        queryKey: [getAllBrandsApi.name]
+        queryKey: ["getAllBrandsApi"]
     });
 
     const { data: classesData } = useQuery<ApiResponseType<CarSpecificsType>>({
         queryFn: () => getAllClassesApi({}),
-        queryKey: [getAllClassesApi.name]
+        queryKey: ["getAllClassesApi"]
     });
 
     const { data: fuelsData } = useQuery<ApiResponseType<CarSpecificsType>>({
         queryFn: () => getAllFuelsApi({}),
-        queryKey: [getAllFuelsApi.name]
+        queryKey: ["getAllFuelsApi"]
     });
 
     const { data: transitionsData } = useQuery<ApiResponseType<CarSpecificsType>>({
         queryFn: () => getAllTransitionsApi({}),
-        queryKey: [getAllTransitionsApi.name]
+        queryKey: ["getAllTransitionsApi"]
     });
 
     const searchForm = useForm<FormInput>();

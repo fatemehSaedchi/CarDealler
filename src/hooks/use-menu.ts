@@ -12,7 +12,7 @@ interface Prop {
 export function useMenu({title, MenuData}: Prop) {
 
     const {data: menusData} = useQuery<ApiResponseType<MenuType>>({
-        queryKey: [getMenusApiCall.name],
+        queryKey: ["getMenusApiCall"],
         queryFn: getMenusApiCall,
         initialData: MenuData
     })
@@ -41,7 +41,7 @@ export function useMenu({title, MenuData}: Prop) {
 //     const initialData = fetchMenuData()
 //
 //     const {data: menusData} = useQuery<ApiResponseType<MenuType>>({
-//         queryKey: [getMenusApiCall.name],
+//         queryKey: ["getMenusApiCall"],
 //         queryFn: () => getMenusApiCall(),
 //         initialData: initialData,
 //         staleTime: 0,

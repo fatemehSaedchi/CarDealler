@@ -21,7 +21,7 @@ export default function Products() {
 
     // const {data: carsData} = useQuery<ApiResponseType<CarsType>>(
     //     {
-    //         queryKey: [getAllCarsApi.name],
+    //         queryKey: ["getAllCarsApi"],
     //         queryFn: () => getAllCarsApi({
     //             populate: [
     //                 'thumbnail',

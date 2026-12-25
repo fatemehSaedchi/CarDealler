@@ -7,7 +7,7 @@ import {getAllCarsApi} from "@/api";
 
 export function PaginatedSlider() {
 
-    const {data: topDealsProduct} = useQuery<ApiResponseType<CarsType>>({queryKey:[getAllCarsApi.name], queryFn:()=>getAllCarsApi({
+    const {data: topDealsProduct} = useQuery<ApiResponseType<CarsType>>({queryKey:["getAllCarsApi"], queryFn:()=>getAllCarsApi({
             populate: ['*'],
             filters:{dealCount: {$notNull: true}}
         })})
