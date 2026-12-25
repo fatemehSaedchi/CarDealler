@@ -11,8 +11,8 @@ export function TrendingSliderCard({data}: Props) {
     const price = formatNumberWithCommas({number: data.attributes.price})
 
     return (
-        <Link href={`/product/${data.id}`} className={''}>
-                <ImageView height={data.attributes.thumbnail.data.attributes.height} width={data.attributes.thumbnail.data.attributes.width} classname="rounded-bl-[100px] h-96 lg:h-[700px] w-full"
+        <Link href={`/product/${data.id}`} className="relative block h-full w-full">
+                <ImageView height={data.attributes.thumbnail.data.attributes.height} width={data.attributes.thumbnail.data.attributes.width} classname="rounded-bl-[60px] lg:rounded-bl-[100px] h-full w-full object-cover"
                      src={data.attributes.thumbnail.data.attributes.url ? data.attributes.thumbnail.data.attributes.url : ''} alt={data.attributes.title}/>
             <div className="w-full pl-[12%] pr-[12%] absolute mx-auto left-0 right-0 top-0 pt-9 sm:pt-12 h-full ">
                 <div className="flex w-full justify-between">

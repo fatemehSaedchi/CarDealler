@@ -12,7 +12,7 @@ interface Props {
 export function TrendingSlider({ sliderData, nextEl, prevEl }: Props) {
     return (
         <Swiper
-            className="rounded-bl-[100px] trendingSlider"
+            className="h-full w-full overflow-hidden rounded-bl-[60px] lg:rounded-bl-[100px] trendingSlider"
             slidesPerView={1}
             spaceBetween={10}
             modules={[Navigation, Autoplay, EffectFade]}
